@@ -1,7 +1,7 @@
 {
   "dealership": "Morrey Mazda Of The Northshore",
-  "generated_at": "2026-12-10T19:50:05",
-  "vehicle_count": 219,
+  "generated_at": "2026-12-10T20:38:08",
+  "vehicle_count": 209,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -19,14 +19,6 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/19f9c48061cd.html",
       "condition": "new",
       "price": 51925.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2025 CX-90 Plug-In Hybrid GT",
-      "vin": "JM3KKDHAXS1237834",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/5861f31c904b.html",
-      "condition": "new",
-      "price": 55225.0,
       "price_currency": "CAD"
     },
     {
@@ -255,14 +247,6 @@
     },
     {
       "name": "Mazda2026 CX-30 GT",
-      "vin": "3MVDMBDL3TM141473",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/7d57ee0ea276.html",
-      "condition": "new",
-      "price": 40875.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GT",
       "vin": "3MVDMBDL9TM141364",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/481b694a4e14.html",
       "condition": "new",
@@ -294,14 +278,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-90 Plug-In Hybrid GT",
-      "vin": "JM3KKDHA3T1391271",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/46f81f7dbf3d.html",
-      "condition": "new",
-      "price": 63425.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-70 Plug-In Hybrid GT",
       "vin": "JM3KJDHA1T1209487",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/5107e37da827.html",
@@ -314,7 +290,7 @@
       "vin": "3MVDMBAY7TM151052",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/ff626d127a3b.html",
       "condition": "new",
-      "price": 44025.0,
+      "price": 43775.0,
       "price_currency": "CAD"
     },
     {
@@ -543,14 +519,6 @@
     },
     {
       "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA6T0176052",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/0cd4c6ff4383.html",
-      "condition": "new",
-      "price": 41675.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GS",
       "vin": "JM3KMBHA6T0163107",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/40236d3e54cf.html",
       "condition": "new",
@@ -571,14 +539,6 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/be00c8eb7e50.html",
       "condition": "new",
       "price": 41875.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GS",
-      "vin": "JM3KMBHA3T0175652",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/bd940a776953.html",
-      "condition": "new",
-      "price": 41675.0,
       "price_currency": "CAD"
     },
     {
@@ -633,14 +593,6 @@
       "name": "Mazda2026 CX-90 Mild Hybrid GT",
       "vin": "JM3KKDHD8T1407717",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/d466adb960b3.html",
-      "condition": "new",
-      "price": 57275.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-90 Mild Hybrid GT",
-      "vin": "JM3KKDHD8T1407958",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/d0caad446e1a.html",
       "condition": "new",
       "price": 57275.0,
       "price_currency": "CAD"
@@ -759,14 +711,6 @@
     },
     {
       "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMDHA4T0194352",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/13d9c64e0c2d.html",
-      "condition": "new",
-      "price": 48875.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
       "vin": "JM3KMDHA6T0194417",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/eae06dc28eab.html",
       "condition": "new",
@@ -811,22 +755,6 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/6bdce80def4c.html",
       "condition": "new",
       "price": 49275.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GS Kuro",
-      "vin": "3MVDMBCL8TM216928",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/9dd55dad4bc5.html",
-      "condition": "new",
-      "price": 37375.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMDHA7T0198167",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/94d291c10f03.html",
-      "condition": "new",
-      "price": 48875.0,
       "price_currency": "CAD"
     },
     {
@@ -899,14 +827,6 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/a749717dd6f5.html",
       "condition": "new",
       "price": 38725.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-90 Mild Hybrid GT",
-      "vin": "JM3KKDHD7T1414495",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/01566e9f64dc.html",
-      "condition": "new",
-      "price": 57275.0,
       "price_currency": "CAD"
     },
     {
@@ -1006,14 +926,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-30 GT",
-      "vin": "3MVDMBDL4TM229478",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/5a2bd357c598.html",
-      "condition": "new",
-      "price": 41175.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-70 Plug-In Hybrid GT",
       "vin": "JM3KJDHA5T1215714",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/c39c5ac63ed1.html",
@@ -1027,14 +939,6 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/115539372611.html",
       "condition": "new",
       "price": 44875.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA7T0217178",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/409b9dc221d6.html",
-      "condition": "new",
-      "price": 44375.0,
       "price_currency": "CAD"
     },
     {
@@ -1126,14 +1030,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GX",
-      "vin": "JM3KMAHA5T0238289",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/f2c8d37fc536.html",
-      "condition": "new",
-      "price": 38625.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GT",
       "vin": "JM3KMDHAXT0236734",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/8005a1775da1.html",
@@ -1198,14 +1094,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GX",
-      "vin": "JM3KMAHA2T0240128",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/754677021700.html",
-      "condition": "new",
-      "price": 38625.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-5 GS",
       "vin": "JM3KMBHA3T0240371",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/0b268f7e84cc.html",
@@ -1251,6 +1139,62 @@
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/51c0fedcbd83.html",
       "condition": "new",
       "price": 50475.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHAXV0253664",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/7cddca6989b4.html",
+      "condition": "new",
+      "price": 39875.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GS",
+      "vin": "JM3KMBHA9V0252673",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/d799c9102acf.html",
+      "condition": "new",
+      "price": 42975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GS",
+      "vin": "JM3KMBHAXV0255212",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/4e2fe0bc5851.html",
+      "condition": "new",
+      "price": 42575.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GS",
+      "vin": "JM3KMBHAXV0255940",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/f8092988e090.html",
+      "condition": "new",
+      "price": 43075.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHA1V0256484",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/9fe3a5fe8d1e.html",
+      "condition": "new",
+      "price": 39875.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHA3V0259600",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/43f24b6cdbb4.html",
+      "condition": "new",
+      "price": 39975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHA5V0259968",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/f1df1acd5aa8.html",
+      "condition": "new",
+      "price": 39475.0,
       "price_currency": "CAD"
     },
     {
@@ -1485,6 +1429,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Mazda3 GT",
+      "vin": "JM1BPADM9S1795926",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/f8065d5e9ea0.html",
+      "year": 2025,
+      "make": "Mazda3",
+      "model": "GT",
+      "condition": "new",
+      "price": 33025.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Mazda3 Sport GS",
       "vin": "JM1BPALL7T1875834",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/498252bdb44a.html",
@@ -1551,17 +1506,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda3 Sport GX",
-      "vin": "JM1BPAKL7T1885717",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/07b9ac830646.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GX",
-      "condition": "new",
-      "price": 28575.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda3 Sport GS",
       "vin": "JM1BPALL4T1885169",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/3d121226c8cd.html",
@@ -1570,17 +1514,6 @@
       "model": "Sport GS",
       "condition": "new",
       "price": 33675.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 Sport GX",
-      "vin": "JM1BPAKL6T1886650",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/a566e3095578.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GX",
-      "condition": "new",
-      "price": 29075.0,
       "price_currency": "CAD"
     },
     {
@@ -1746,17 +1679,6 @@
       "model": "GX",
       "condition": "new",
       "price": 28125.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 GX",
-      "vin": "3MZBPABLXTM513787",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/81148f86fd5f.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "GX",
-      "condition": "new",
-      "price": 27825.0,
       "price_currency": "CAD"
     },
     {
@@ -1933,17 +1855,6 @@
       "model": "Sport GX",
       "condition": "new",
       "price": 28575.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 Sport GT",
-      "vin": "JM1BPAML8T1910279",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/new/53b0cf45367d.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GT",
-      "condition": "new",
-      "price": 37375.0,
       "price_currency": "CAD"
     }
   ]
