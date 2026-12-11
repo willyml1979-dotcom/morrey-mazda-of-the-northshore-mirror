@@ -1,6 +1,6 @@
 {
   "dealership": "Morrey Mazda Of The Northshore",
-  "generated_at": "2026-11-18T22:38:04",
+  "generated_at": "2026-12-10T19:50:05",
   "vehicle_count": 219,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -1254,6 +1254,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2015 Mercedes-Benz B250",
+      "vin": "WDDMH4EB3FJ299245",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/b8c8eb587014.html",
+      "year": 2015,
+      "make": "Mercedes-Benz",
+      "model": "B250",
+      "condition": "used",
+      "price": 10900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2018 Audi Q7",
       "vin": "WA1WAAF77JD044292",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/b331b52b8d3a.html",
@@ -1261,18 +1272,7 @@
       "make": "Audi",
       "model": "Q7",
       "condition": "used",
-      "price": 29900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Mazda Mazda3",
-      "vin": "JM1BN1L72J1156562",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/9694fbb2b4f3.html",
-      "year": 2018,
-      "make": "Mazda",
-      "model": "Mazda3",
-      "condition": "used",
-      "price": 16900.0,
+      "price": 28900.0,
       "price_currency": "CAD"
     },
     {
@@ -1283,7 +1283,7 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 22900.0,
+      "price": 20900.0,
       "price_currency": "CAD"
     },
     {
@@ -1294,7 +1294,7 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 22900.0,
+      "price": 21900.0,
       "price_currency": "CAD"
     },
     {
@@ -1327,18 +1327,7 @@
       "make": "Nissan",
       "model": "Qashqai",
       "condition": "used",
-      "price": 22900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Mazda MX-30 EV",
-      "vin": "JM1DRADB9N0100548",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/fa856cc826c5.html",
-      "year": 2022,
-      "make": "Mazda",
-      "model": "MX-30 EV",
-      "condition": "used",
-      "price": 18900.0,
+      "price": 21900.0,
       "price_currency": "CAD"
     },
     {
@@ -1349,7 +1338,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 33900.0,
+      "price": 32900.0,
       "price_currency": "CAD"
     },
     {
@@ -1375,17 +1364,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda CX-5",
-      "vin": "JM3KFBCM1P0111255",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/ba34f282b367.html",
-      "year": 2023,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 29900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Mazda CX-50",
       "vin": "7MMVABDY9PN118365",
       "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/77f9c56ac858.html",
@@ -1398,13 +1376,13 @@
     },
     {
       "name": "2023 Mazda CX-5",
-      "vin": "JM3KFBCM2P0177443",
-      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/74a4150dc4d2.html",
+      "vin": "JM3KFBDM7P0154870",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/8df4ea8dd0b0.html",
       "year": 2023,
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 29900.0,
+      "price": 30900.0,
       "price_currency": "CAD"
     },
     {
@@ -1415,7 +1393,7 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 31900.0,
+      "price": 30900.0,
       "price_currency": "CAD"
     },
     {
@@ -1426,7 +1404,7 @@
       "make": "Mazda",
       "model": "Mazda3",
       "condition": "used",
-      "price": 33900.0,
+      "price": 31900.0,
       "price_currency": "CAD"
     },
     {
@@ -1448,7 +1426,7 @@
       "make": "Mazda",
       "model": "CX-90 PHEV",
       "condition": "used",
-      "price": 43900.0,
+      "price": 42900.0,
       "price_currency": "CAD"
     },
     {
@@ -1470,7 +1448,18 @@
       "make": "Mazda",
       "model": "CX-90 PHEV",
       "condition": "used",
-      "price": 43900.0,
+      "price": 42900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-50",
+      "vin": "7MMVABDM3RN222530",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/4e4afa2d2b6b.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-50",
+      "condition": "used",
+      "price": 35900.0,
       "price_currency": "CAD"
     },
     {
@@ -1482,6 +1471,17 @@
       "model": "Mazda3",
       "condition": "used",
       "price": 25900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mazda Mazda3",
+      "vin": "JM1BPBDYXS1751569",
+      "url": "https://willyml1979-dotcom.github.io/morrey-mazda-of-the-northshore-mirror/used/90eba0b2d605.html",
+      "year": 2025,
+      "make": "Mazda",
+      "model": "Mazda3",
+      "condition": "used",
+      "price": 32900.0,
       "price_currency": "CAD"
     },
     {
